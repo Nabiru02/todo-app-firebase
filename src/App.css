@@ -1,0 +1,169 @@
+/* GLOBAL */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  margin: 0;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* CARD */
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+}
+
+/* HOVER CARD */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.7);
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+}
+
+/* EMAIL */
+.email {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+  width: 100%;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* INPUT GROUP */
+.input-group {
+  display: flex;
+  gap: 5px;
+}
+
+/* INPUT */
+.input-group input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+/* BUTTON */
+.input-group button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* TODO LIST */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* TODO ITEM */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #334155;
+  transition: 0.2s;
+}
+
+/* HOVER TODO */
+.todo-item:hover {
+  background: #1e293b;
+}
+
+/* TODO TEXT */
+.todo-item span {
+  cursor: pointer;
+}
+
+/* DONE */
+.done {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+/* AUTH CONTAINER */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* AUTH CARD */
+.auth-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* AUTH INPUT */
+.auth-card input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+/* AUTH BUTTON */
+.auth-card button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* SWITCH LOGIN/REGISTER */
+.auth-switch {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+button:hover {
+  opacity: 0.9;
+}
